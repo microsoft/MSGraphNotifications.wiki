@@ -9,7 +9,7 @@ For now, we invite you to learn more about Microsoft Graph notifications at thes
   - Download, build, and run a sample web client: https://github.com/microsoft/MSGraphNotifications/tree/master/Javascript/sample-app
 - The Windows SDK is now in preview.
   - Get the SDK here: [`Microsoft.UserNotifications.Client`](https://www.nuget.org/packages/Microsoft.UserNotifications.Client/)
-  - Download, build, and run a sample app: https://github.com/microsoft/MSGraphNotifications/tree/master/Windows/GraphNotificationsSample
+  - Download, build, and run a sample app: **pending**
 - The iOS SDK is now in preview.
   - Get the SDK and learn how to integrate into your web application here: **pending**
   - Download, build, and run a sample app: https://github.com/microsoft/MSGraphNotifications/tree/master/iOS/GraphNotificationsSample
